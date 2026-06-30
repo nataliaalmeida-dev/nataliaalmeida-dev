@@ -1,4 +1,6 @@
-## Hi there 👋
+## Olá devs 👋
+
+Sou estudante de Análise e Desenvolvimento de Sistemas e quero me especializar em Testes de Sofware. 
 
 <!--
 **nataliaalmeida-dev/nataliaalmeida-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -13,4 +15,4 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+--
